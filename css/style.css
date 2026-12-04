@@ -306,7 +306,7 @@ h1 span {
   display: grid; grid-template-columns: 1fr;
   gap: 28px; align-items: start;
 }
-.price-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: stretch; }
+.price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
 .ico svg {
   width: 20px; height: 20px; display: block;
 }
