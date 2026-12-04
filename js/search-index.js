@@ -182,32 +182,32 @@ window.MIRAGE_SEARCH_INDEX = [
   {
     title: "Pricing and license",
     url: "pricing.html",
-    tags: ["pricing", "license", "recharge", "telegram", "lifetime", "diwali", "offer"],
-    text: "Standard 15 days ₹1049, no offer. Diwali: 30 days ₹1250 ($13), was ₹1599. 90 days ₹3899 ($39), was ₹4599 or $50. Lifetime $550, was $1100. Buy via Telegram admin."
+    tags: ["pricing", "license", "recharge", "telegram", "lifetime", "monthly"],
+    text: "15 days ₹1049. Monthly $20. 30 days ₹1599. 90 days ₹4599 or $50. Lifetime $1100. Buy via Telegram admin."
   },
   {
-    title: "Diwali offer",
+    title: "Prices",
     url: "diwali-offer.html",
-    tags: ["diwali", "diwali offer", "offer", "1250", "550", "price"],
-    text: "Mirage Spoofer Diwali offer. 30 days ₹1250 was ₹1599. 90 days ₹3899 was ₹4599. Lifetime $550 was $1100. 15 days ₹1049."
+    tags: ["price", "monthly", "20", "1100", "license"],
+    text: "Mirage Spoofer regular prices. Diwali offer ended. 15 days ₹1049. Monthly $20. 30 days ₹1599. 90 days ₹4599. Lifetime $1100."
   },
   {
     title: "Mirage Spoofer price",
     url: "mirage-spoofer-price.html",
-    tags: ["price", "cost", "₹1250", "license price", "diwali"],
-    text: "Mirage Spoofer price. 15 days ₹1049. Diwali 30 days ₹1250, 90 days ₹3899, Lifetime $550."
+    tags: ["price", "cost", "monthly", "license price"],
+    text: "Mirage Spoofer price. 15 days ₹1049. Monthly $20. 30 days ₹1599. 90 days ₹4599. Lifetime $1100."
   },
   {
     title: "Mirage Spoofer lifetime",
     url: "mirage-spoofer-lifetime.html",
-    tags: ["lifetime", "one time", "$550", "$1100", "license"],
-    text: "Mirage Spoofer lifetime license. Diwali $550. Regular lifetime price $1100. One account, one device."
+    tags: ["lifetime", "one time", "$1100", "license"],
+    text: "Mirage Spoofer lifetime license is $1100. One account, one device."
   },
   {
     title: "Buy Mirage Spoofer",
     url: "buy-mirage-spoofer.html",
-    tags: ["buy", "license", "telegram", "admin", "diwali"],
-    text: "Buy Mirage Spoofer from Telegram admin @Miragespoofer. Diwali 30 days ₹1250, 90 days ₹3899, Lifetime $550."
+    tags: ["buy", "license", "telegram", "admin", "monthly"],
+    text: "Buy Mirage Spoofer from Telegram admin @Miragespoofer. Monthly $20. 30 days ₹1599. Lifetime $1100."
   },
   {
     title: "Android ID changer",

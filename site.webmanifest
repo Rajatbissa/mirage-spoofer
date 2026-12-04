@@ -6,8 +6,8 @@
   "scope": "/",
   "display": "browser",
   "lang": "en-IN",
-  "background_color": "#120E1F",
-  "theme_color": "#120E1F",
+  "background_color": "#07131c",
+  "theme_color": "#07131c",
   "icons": [
     {
       "src": "/logo-mark.png",
