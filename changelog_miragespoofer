@@ -1,13 +1,13 @@
-Mirage Spoofer v21.39
+Mirage Helper v13.1
 
-versionCode: 95
+# Mirage Helper v13.1
 
-Use with Helper v12.
+Backup, restore aur proxy pehle jaisa chalte hain. Ab galat success nahi dikhega.
 
-- Anti-Root Mode: hide su folders and Magisk / LSPosed from the app list.
-- Auto stealth on apps enabled on Home.
-- License unlocks live after activation.
-- Pair with Helper v12 (mount hide and maps file filter).
-- Does not claim Play Integrity or SafetyNet.
+- Backup tabhi DONE hai jab app data ka tar ban jaye. Tar fail ho to `ERROR: BACKUP_FAILED`.
+- Restore tabhi DONE hai jab archive sahi se khule. Missing ya corrupt archive pe `ERROR: RESTORE_FAILED`.
+- Firebase lock reject pe `DEVICE_LIMIT_REACHED`. App jawab na de to `ERROR: TIMEOUT`.
+- Proxy tabhi DONE hai jab tun2socks chal raha ho aur tun0 up ho. Warna `ERROR: PROXY_START`.
+- Proxy user/password mein `@` ya `:` ab URL ko nahi todte.
 
-Install Mirage_Spoofer_v21.39.apk over the current official app.
+versionCode 16. Purane v13.0 (15) aur v12 (14) dono se upar hai, isliye Magisk update dikhayega.
