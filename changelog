@@ -1,3 +1,14 @@
+# Mirage Helper v13.3
+
+Auto Clear ab target app ka login sach mein hataata hai.
+
+- Jo bhi app target mein ON hai, usi pe ek worker. Koi fixed app list nahi.
+- Backup, clear aur restore parallel chalte hain.
+- Clear sirf cache nahi, app ki files hataata hai. Parallel `pm clear` fail hone pe bhi login nahi rehta.
+- Auto Clear off ho to data nahi chhedta.
+
+versionCode 18. v13.2 (17) se upar hai, isliye Magisk ye update dikhayega.
+
 # Mirage Helper v13.2
 
 Backup aur restore ab ek-ek app pe nahi chalte.
