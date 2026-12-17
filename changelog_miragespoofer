@@ -1,12 +1,12 @@
-Mirage Helper v13.3
+Mirage Spoofer v21.98
 
-# Mirage Helper v13.3
+# Mirage Spoofer v21.98
 
-Auto Clear ab target app ka login sach mein hataata hai.
+Teleport ab target apps pe ek-ek command nahi bhejta.
 
-- Jo bhi app target mein ON hai, usi pe ek worker. Koi fixed app list nahi.
-- Backup, clear aur restore parallel chalte hain.
-- Clear sirf cache nahi, app ki files hataata hai. Parallel `pm clear` fail hone pe bhi login nahi rehta.
-- Auto Clear off ho to data nahi chhedta.
+- Jitni apps target mein ON hain, utne workers. Backup, clear aur restore saath chalte hain.
+- Auto Clear setting ke saath sync hai. Off ho to naya profile app data nahi chhedta. On ho to clear hota hai.
+- Account screen ka Helper button installed helper version dekhta hai aur nayi zip download karta hai.
+- Proxy user ya password mein `@` ya `:` ho to URL nahi tootta.
 
-versionCode 18. v13.2 (17) se upar hai, isliye Magisk ye update dikhayega.
+versionCode 156.
