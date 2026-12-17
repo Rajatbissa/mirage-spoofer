@@ -1,13 +1,12 @@
-Mirage Helper v13.1
+Mirage Helper v13.3
 
-# Mirage Helper v13.1
+# Mirage Helper v13.3
 
-Backup, restore aur proxy pehle jaisa chalte hain. Ab galat success nahi dikhega.
+Auto Clear ab target app ka login sach mein hataata hai.
 
-- Backup tabhi DONE hai jab app data ka tar ban jaye. Tar fail ho to `ERROR: BACKUP_FAILED`.
-- Restore tabhi DONE hai jab archive sahi se khule. Missing ya corrupt archive pe `ERROR: RESTORE_FAILED`.
-- Firebase lock reject pe `DEVICE_LIMIT_REACHED`. App jawab na de to `ERROR: TIMEOUT`.
-- Proxy tabhi DONE hai jab tun2socks chal raha ho aur tun0 up ho. Warna `ERROR: PROXY_START`.
-- Proxy user/password mein `@` ya `:` ab URL ko nahi todte.
+- Jo bhi app target mein ON hai, usi pe ek worker. Koi fixed app list nahi.
+- Backup, clear aur restore parallel chalte hain.
+- Clear sirf cache nahi, app ki files hataata hai. Parallel `pm clear` fail hone pe bhi login nahi rehta.
+- Auto Clear off ho to data nahi chhedta.
 
-versionCode 16. Purane v13.0 (15) aur v12 (14) dono se upar hai, isliye Magisk update dikhayega.
+versionCode 18. v13.2 (17) se upar hai, isliye Magisk ye update dikhayega.
