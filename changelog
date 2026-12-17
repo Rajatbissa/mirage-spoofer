@@ -1,3 +1,13 @@
+# Mirage Helper v13.2
+
+Backup aur restore ab ek-ek app pe nahi chalte.
+
+- Jitne target apps on hain, utne workers ek saath chalte hain. 20 apps = 20 workers.
+- Backup ek command mein parallel. Uske baad restore/wipe bhi parallel.
+- Proxy aur error reporting v13.1 jaisi hai: failed tar ya dead proxy pe `DONE` nahi.
+
+versionCode 17. v13.1 (16) se upar hai, isliye Magisk ye update dikhayega.
+
 # Mirage Helper v13.1
 
 Backup, restore aur proxy pehle jaisa chalte hain. Ab galat success nahi dikhega.
