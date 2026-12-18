@@ -1,6 +1,6 @@
 {
-  "version": "v13.4.2",
-  "versionCode": 20,
-  "zipUrl": "https://github.com/Rajatbissa/mirage-spoofer/releases/download/v13.4.2/MirageHelperV13.4.2.zip",
-  "changelog": "https://raw.githubusercontent.com/Rajatbissa/mirage-spoofer/main/changelog"
+  "version": "v13.4.3",
+  "versionCode": 21,
+  "zipUrl": "https://github.com/Rajatbissa/mirage-spoofer/releases/download/v13.4.3/MirageHelperV13.4.3.zip",
+  "changelog": "https://raw.githubusercontent.com/Rajatbissa/mirage-spoofer/refs/heads/main/changelog"
 }
