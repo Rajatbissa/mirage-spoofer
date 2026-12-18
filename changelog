@@ -1,3 +1,29 @@
+# Mirage Helper v13.4
+
+Backup/restore bus fix — v13.2 zip broken tha; v13.3 se upar.
+
+- **BACKUP_MANY / APPLY_MANY** — teleport backup & restore sahi chalte hain.
+- Vault folder fallback: `Uber__008` → purana `Uber_008` backup.
+- Restore archive missing → deep wipe (same Uber account bleed fix).
+- Har command ke baad `mirage.cmd` clear + 0.5s sleep (stuck loop nahi).
+- **Pair with Mirage Spoofer APK v22.01+** (profile ID vault + import crash fix).
+
+`versionCode 19`. v13.3 (18) se upar hai, isliye Magisk ye update dikhayega.
+
+Zip: `MirageHelperV13.4.zip`
+
+---
+
+# Mirage Spoofer v22.01 (APK)
+
+- Profile ID (`MRG-…`) + backup path by ID/name.
+- Import backup crash fix (Restore Center).
+- Excel export improvements.
+
+`versionCode 159`. APK: `dist/Mirage_Spoofer_OFFICIAL.apk`
+
+---
+
 # Mirage Helper v13.3
 
 Auto Clear ab target app ka login sach mein hataata hai.
@@ -7,7 +33,7 @@ Auto Clear ab target app ka login sach mein hataata hai.
 - Clear sirf cache nahi, app ki files hataata hai. Parallel `pm clear` fail hone pe bhi login nahi rehta.
 - Auto Clear off ho to data nahi chhedta.
 
-versionCode 18. v13.2 (17) se upar hai, isliye Magisk ye update dikhayega.
+`versionCode 18`. v13.2 (17) se upar hai, isliye Magisk ye update dikhayega.
 
 # Mirage Helper v13.2
 
@@ -17,7 +43,7 @@ Backup aur restore ab ek-ek app pe nahi chalte.
 - Backup ek command mein parallel. Uske baad restore/wipe bhi parallel.
 - Proxy aur error reporting v13.1 jaisi hai: failed tar ya dead proxy pe `DONE` nahi.
 
-versionCode 17. v13.1 (16) se upar hai, isliye Magisk ye update dikhayega.
+`versionCode 17`. v13.1 (16) se upar hai, isliye Magisk ye update dikhayega.
 
 # Mirage Helper v13.1
 
@@ -29,7 +55,7 @@ Backup, restore aur proxy pehle jaisa chalte hain. Ab galat success nahi dikhega
 - Proxy tabhi DONE hai jab tun2socks chal raha ho aur tun0 up ho. Warna `ERROR: PROXY_START`.
 - Proxy user/password mein `@` ya `:` ab URL ko nahi todte.
 
-versionCode 16. Purane v13.0 (15) aur v12 (14) dono se upar hai, isliye Magisk update dikhayega.
+`versionCode 16`. Purane v13.0 (15) aur v12 (14) dono se upar hai, isliye Magisk update dikhayega.
 
 # 🛡️ Mirage Helper v12
 
@@ -37,12 +63,11 @@ Target apps ke liye naya **anti-detection layer**. Purane Helper se upgrade karo
 
 ### ✨ Naya kya aaya
 
-- 🗂️ **Mount hide** — Magisk, `su`, `/data/adb` target app ko folder ki tarah nahi dikhte  
-- 📄 **Maps filter** — `/proc/maps` file se magisk / lsposed / mirage lines hata ke saaf copy bind  
-- 🎯 **Auto STEALTH** — jo apps tick hain, chalte hi hide (backup/restore ke time skip)  
-- 👻 **Java + Helper** — APK me Anti-Root on rakho: Magisk / LSPosed / Mirage list se bhi gayab  
+- 🗂️ **Mount hide** — Magisk, `su`, `/data/adb` target app ko folder ki tarah nahi dikhte
+- 📄 **Maps filter** — `/proc/maps` file se magisk / lsposed / mirage lines hata ke saaf copy bind
+- 🎯 **Auto STEALTH** — jo apps tick hain, chalte hi hide (backup/restore ke time skip)
+- 👻 **Java + Helper** — APK me Anti-Root on rakho: Magisk / LSPosed / Mirage list se bhi gayab
 
 ### ⚠️ Limit
 
 Play Integrity / RAM scan nahi. Folder + APK list + maps **file** hide.
-
