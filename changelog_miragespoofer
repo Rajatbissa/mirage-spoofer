@@ -1,11 +1,13 @@
-Mirage Helper v13.4.2
+Mirage Helper v13.4.3
 
-# Mirage Helper v13.4.2
+# Mirage Helper v13.4.3
 
-- **TELEPORT_MANY** — backup + restore ek command; teleport dialog atakna fix.
-- Vault path fallback + missing archive deep wipe (session bleed).
-- Pair **Mirage Spoofer APK v22.01+**.
+Same as v13.4.2 (TELEPORT_MANY + stuck dialog fix).
 
-Flash: Magisk/APatch → `MirageHelperV13.4.2.zip` → **reboot**.
+- `updateJson` → `refs/heads/main/update.json` (APatch fetch)
+- `versionCode: 21` — OTA over 13.4 / 13.4.2 (code 19–20)
 
-`versionCode=20` (updates over v13.4 / v13.3).
+versionCode: 21
+version: v13.4.3
+
+Flash → reboot. APK v22.01+.
