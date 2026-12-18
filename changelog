@@ -1,3 +1,17 @@
+# Mirage Helper v13.4.2
+
+Teleport stuck dialog fix — ek hi `TELEPORT_MANY` command (backup + restore).
+
+- Profile switch pe double handshake hata diya (fast, timeout + 130s loader watchdog APK side).
+- Vault fallback + restore-missing wipe (v13.4 jaisa).
+- **APK v22.01+** install karo saath me.
+
+`versionCode 20`. v13.3 (18) / v13.4 (19) se upar — root app me update dikhega.
+
+Zip: `MirageHelperV13.4.2.zip`
+
+---
+
 # Mirage Helper v13.4
 
 Backup/restore bus fix — v13.2 zip broken tha; v13.3 se upar.
