@@ -1,12 +1,11 @@
-Mirage Spoofer v21.98
+Mirage Helper v13.4.2
 
-# Mirage Spoofer v21.98
+# Mirage Helper v13.4.2
 
-Teleport ab target apps pe ek-ek command nahi bhejta.
+- **TELEPORT_MANY** — backup + restore ek command; teleport dialog atakna fix.
+- Vault path fallback + missing archive deep wipe (session bleed).
+- Pair **Mirage Spoofer APK v22.01+**.
 
-- Jitni apps target mein ON hain, utne workers. Backup, clear aur restore saath chalte hain.
-- Auto Clear setting ke saath sync hai. Off ho to naya profile app data nahi chhedta. On ho to clear hota hai.
-- Account screen ka Helper button installed helper version dekhta hai aur nayi zip download karta hai.
-- Proxy user ya password mein `@` ya `:` ho to URL nahi tootta.
+Flash: Magisk/APatch → `MirageHelperV13.4.2.zip` → **reboot**.
 
-versionCode 156.
+`versionCode=20` (updates over v13.4 / v13.3).
