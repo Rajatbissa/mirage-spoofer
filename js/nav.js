@@ -102,72 +102,23 @@
     if (svg) link.insertAdjacentHTML("afterbegin", svg);
   });
 
-  startWinter();
-
-function startWinter() {
-    if (document.querySelector('.winter-sky')) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var canvas = document.createElement('canvas');
-    canvas.className = 'winter-sky';
-    canvas.setAttribute('aria-hidden', 'true');
-    document.body.insertBefore(canvas, document.body.firstChild);
-    var ctx = canvas.getContext('2d');
-    var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-    var w = 0;
-    var h = 0;
-    var flakes = [];
-    function resize() {
-      w = window.innerWidth;
-      h = window.innerHeight;
-      canvas.width = Math.floor(w * dpr);
-      canvas.height = Math.floor(h * dpr);
-      canvas.style.width = w + 'px';
-      canvas.style.height = h + 'px';
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var count = w < 800 ? 42 : 86;
-      flakes = [];
-      var i;
-      for (i = 0; i < count; i++) {
-        flakes.push({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          r: 0.7 + Math.random() * 2.1,
-          s: 0.28 + Math.random() * 1.05,
-          drift: (Math.random() - 0.5) * 0.35,
-          phase: Math.random() * Math.PI * 2
-        });
-      }
+  if (document.body && !document.body.hasAttribute("data-mirage-ai-off")) {
+    if (!document.querySelector('link[href*="mirage-ai.css"]')) {
+      var aiCss = document.createElement("link");
+      aiCss.rel = "stylesheet";
+      aiCss.href = asset("css/mirage-ai.css?v=1");
+      document.head.appendChild(aiCss);
     }
-    resize();
-    window.addEventListener('resize', resize);
-    function frame(now) {
-      if (document.hidden) {
-        requestAnimationFrame(frame);
-        return;
-      }
-      ctx.clearRect(0, 0, w, h);
-      var wash = ctx.createLinearGradient(0, 0, 0, h * 0.45);
-      wash.addColorStop(0, 'rgba(190, 230, 255, 0.07)');
-      wash.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = wash;
-      ctx.fillRect(0, 0, w, h);
-      var t = now / 1000;
-      var i;
-      for (i = 0; i < flakes.length; i++) {
-        var f = flakes[i];
-        f.y += f.s;
-        f.x += f.drift + Math.sin(t * 0.8 + f.phase) * 0.28;
-        if (f.y > h + 6) { f.y = -6; f.x = Math.random() * w; }
-        if (f.x > w + 6) f.x = -6;
-        if (f.x < -6) f.x = w + 6;
-        ctx.globalAlpha = 0.28 + (f.r / 3) * 0.5;
-        ctx.fillStyle = '#f7fcff';
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.globalAlpha = 1;
-      requestAnimationFrame(frame);
+    if (!window.__mirageAiLoading) {
+      window.__mirageAiLoading = true;
+      var kb = document.createElement("script");
+      kb.src = asset("js/mirage-ai-knowledge.js?v=1");
+      kb.onload = function () {
+        var ai = document.createElement("script");
+        ai.src = asset("js/mirage-ai.js?v=1");
+        document.body.appendChild(ai);
+      };
+      document.body.appendChild(kb);
     }
-    requestAnimationFrame(frame);
-  }})();
+  }
+})();

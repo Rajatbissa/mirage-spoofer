@@ -3,7 +3,7 @@ window.MIRAGE_SEARCH_INDEX = [
     title: "Setup",
     url: "setup.html",
     tags: ["setup", "install", "getting started", "root", "helper", "lsposed"],
-    text: "Setup Mirage Spoofer: Magisk or KernelSU, Helper module, official APK v21.39, LSPosed, login. Official Telegram for help."
+    text: "Setup Mirage Spoofer: Magisk or KernelSU, Helper module, official APK v21.38, LSPosed, login. Official Telegram for help."
   },
   {
     title: "Mirage Spoofer Telegram group",
@@ -15,7 +15,7 @@ window.MIRAGE_SEARCH_INDEX = [
     title: "How to install Mirage Spoofer",
     url: "guide.html#install",
     tags: ["install", "setup", "apk", "download", "root", "helper", "root module"],
-    text: "Install Helper Magisk KernelSU root module then Mirage Spoofer v21.39 APK and allow root."
+    text: "Install Helper Magisk KernelSU root module then Mirage Spoofer v21.38 APK and allow root."
   },
   {
     title: "How to use Mirage Spoofer",
@@ -68,8 +68,8 @@ window.MIRAGE_SEARCH_INDEX = [
   {
     title: "Download APK and Helper",
     url: "download.html",
-    tags: ["download", "apk", "helper", "v21.39", "root module"],
-    text: "Official Mirage Spoofer v21.39 APK and Helper root module zip."
+    tags: ["download", "apk", "helper", "v21.38", "root module"],
+    text: "Official Mirage Spoofer v21.38 APK and Helper root module zip."
   },
   {
     title: "Root module — Magisk Helper",
@@ -92,8 +92,8 @@ window.MIRAGE_SEARCH_INDEX = [
   {
     title: "Mirage Spoofer APK",
     url: "apk.html",
-    tags: ["apk", "download", "v21.39"],
-    text: "Official Mirage Spoofer APK v21.39 from GitHub."
+    tags: ["apk", "download", "v21.38"],
+    text: "Official Mirage Spoofer APK v21.38 from GitHub."
   },
   {
     title: "Docs hub",
@@ -153,13 +153,13 @@ window.MIRAGE_SEARCH_INDEX = [
     title: "Blog",
     url: "blog/",
     tags: ["blog", "posts", "guide"],
-    text: "Official Mirage Spoofer blog: how to install Helper and APK v21.39, spoof location with timezone, proxy connect, spoof IP, enable LSPosed."
+    text: "Official Mirage Spoofer blog: how to install Helper and APK v21.38, spoof location with timezone, proxy connect, spoof IP, enable LSPosed."
   },
   {
     title: "Blog: How to install Mirage Spoofer",
     url: "blog/install-mirage-spoofer.html",
-    tags: ["blog", "install", "v21.39", "helper"],
-    text: "Install Helper Magisk or KernelSU zip first, reboot, then APK v21.39, then LSPosed scope and allow root."
+    tags: ["blog", "install", "v21.38", "helper"],
+    text: "Install Helper Magisk or KernelSU zip first, reboot, then APK v21.38, then LSPosed scope and allow root."
   },
   {
     title: "Blog: Spoof location with timezone",
@@ -182,32 +182,32 @@ window.MIRAGE_SEARCH_INDEX = [
   {
     title: "Pricing and license",
     url: "pricing.html",
-    tags: ["pricing", "license", "recharge", "telegram", "lifetime", "monthly"],
-    text: "15 days ₹1049. 30 days ₹1599 ($20). 90 days ₹4599 or $50. Lifetime $1100. Buy via Telegram admin."
+    tags: ["pricing", "license", "recharge", "telegram", "lifetime"],
+    text: "Standard 15 days ₹1049. Professional 30 days ₹2000. Enterprise 90 days ₹4599 or $50. Limited Lifetime $1050 (5 seats). Diwali pages may show lower promo rates. Buy via Telegram admin @Miragespoofer."
   },
   {
-    title: "Prices",
+    title: "Diwali offer",
     url: "diwali-offer.html",
-    tags: ["price", "monthly", "20", "1100", "license"],
-    text: "Mirage Spoofer regular prices. Diwali offer ended. 15 days ₹1049. 30 days ₹1599 ($20). 90 days ₹4599. Lifetime $1100."
+    tags: ["diwali", "diwali offer", "offer", "1250", "550", "price"],
+    text: "Mirage Spoofer Diwali offer. 30 days ₹1250 was ₹2000. 90 days ₹3899 was ₹4599. Lifetime $550 was $1100. 15 days ₹1049."
   },
   {
     title: "Mirage Spoofer price",
     url: "mirage-spoofer-price.html",
-    tags: ["price", "cost", "monthly", "license price"],
-    text: "Mirage Spoofer price. 15 days ₹1049. 30 days ₹1599 ($20). 90 days ₹4599. Lifetime $1100."
+    tags: ["price", "cost", "license price", "diwali"],
+    text: "Mirage Spoofer price. 15 days ₹1049. Diwali 30 days ₹1250, 90 days ₹3899, Lifetime $550."
   },
   {
     title: "Mirage Spoofer lifetime",
     url: "mirage-spoofer-lifetime.html",
-    tags: ["lifetime", "one time", "$1100", "license"],
-    text: "Mirage Spoofer lifetime license is $1100. One account, one device."
+    tags: ["lifetime", "one time", "550", "1100", "license"],
+    text: "Mirage Spoofer lifetime license. Diwali $550. Regular lifetime price $1100. One account, one device."
   },
   {
     title: "Buy Mirage Spoofer",
     url: "buy-mirage-spoofer.html",
-    tags: ["buy", "license", "telegram", "admin", "monthly"],
-    text: "Buy Mirage Spoofer from Telegram admin @Miragespoofer. 30 days ₹1599 ($20). Lifetime $1100."
+    tags: ["buy", "license", "telegram", "admin", "diwali"],
+    text: "Buy Mirage Spoofer from Telegram admin @Miragespoofer. Diwali 30 days ₹1250, 90 days ₹3899, Lifetime $550."
   },
   {
     title: "Android ID changer",
@@ -242,7 +242,7 @@ window.MIRAGE_SEARCH_INDEX = [
   {
     title: "Android serial changer",
     url: "android-serial-changer.html",
-    tags: ["serial", "serial number", "ro.serialno", "build serial"],
+    tags: ["serial", "serial number", "build serial"],
     text: "Android serial number changer. Build and serial-style identity sit on the Mirage profile."
   },
   {
@@ -294,69 +294,15 @@ window.MIRAGE_SEARCH_INDEX = [
     text: "Compare Geergit, Mantle, and Mirage Spoofer for rooted Android identity spoof."
   },
   {
-    title: "Blog: Change Android device ID",
-    url: "blog/device-id-changer-android.html",
-    tags: ["blog", "device id changer", "android id", "ssaid", "root"],
-    text: "How to change Android device ID on root with Helper, LSPosed, and Mirage profiles."
-  },
-  {
-    title: "Magisk root",
-    url: "magisk.html",
-    tags: ["magisk", "magisk root", "zygisk", "denylist"],
-    text: "Magisk root for Mirage Spoofer: Zygisk, DenyList, Helper Magisk module, LSPosed, then APK."
-  },
-  {
-    title: "Magisk module zip",
-    url: "magisk-module.html",
-    tags: ["magisk module", "magisk module zip", "flash magisk module", "helper zip"],
-    text: "Flash Mirage Helper as a Magisk module from storage, then reboot. APK is not the module."
-  },
-  {
-    title: "KernelSU",
-    url: "kernelsu.html",
-    tags: ["kernelsu", "kernel su", "ksu", "kernelsu module"],
-    text: "KernelSU root path: flash the same Helper zip as a KernelSU module, then APK and LSPosed."
-  },
-  {
-    title: "Zygisk",
-    url: "zygisk.html",
-    tags: ["zygisk", "magisk zygisk", "zygisk lsposed"],
-    text: "Enable Zygisk in Magisk before LSPosed and Mirage Spoofer."
-  },
-  {
-    title: "Hide root",
-    url: "hide-root.html",
-    tags: ["hide root", "hide magisk", "anti root", "magisk hide", "hide su"],
-    text: "Anti-Root Mode and Helper v12 hide su folders and Magisk/LSPosed from the app list. Not Play Integrity."
-  },
-  {
-    title: "Rooted Android",
-    url: "rooted-android.html",
-    tags: ["rooted android", "root android", "rooted phone", "root required"],
-    text: "Mirage Spoofer is for rooted Android only: Magisk or KernelSU, Helper, LSPosed, official APK."
-  },
-  {
-    title: "IMEI changer",
-    url: "imei-changer.html",
-    tags: ["imei changer", "imei changer android", "change imei root", "imei spoofer"],
-    text: "IMEI changer on rooted Android via LSPosed profiles. Helper required. Educational use, follow local law."
-  },
-  {
     title: "How to join the Mirage Spoofer Telegram group",
     url: "blog/telegram-group.html",
     tags: ["blog", "telegram", "telegram group", "miragespoofer_root", "join", "t.me"],
     text: "Join the official group at t.me/miragespoofer_root. Username must be miragespoofer_root. License is admin @Miragespoofer."
   },
   {
-    title: "Sitemap",
-    url: "sitemap.html",
-    tags: ["sitemap", "all pages", "magisk", "kernelsu"],
-    text: "Complete list of official Mirage Spoofer pages including Magisk, KernelSU, hide root, IMEI changer."
-  },
-  {
-    title: "Root and module keyword index",
-    url: "root/",
-    tags: ["magisk", "kernelsu", "zygisk", "lsposed", "helper", "hide root", "root module", "sitemap"],
-    text: "235 Magisk, KernelSU, Zygisk, LSPosed, Helper zip, and hide-root long-tail pages plus the official download."
+    title: "Blog: Change Android device ID",
+    url: "blog/device-id-changer-android.html",
+    tags: ["blog", "device id changer", "android id", "ssaid", "root"],
+    text: "How to change Android device ID on root with Helper, LSPosed, and Mirage profiles."
   }
 ];

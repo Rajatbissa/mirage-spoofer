@@ -1,13 +1,8 @@
-Mirage Helper v13.4.3
+Mirage Spoofer v21.37 | Official
 
-# Mirage Helper v13.4.3
+What's new:
+- Login and home screen stability fixes.
+- App opens and refreshes more reliably after install.
 
-Same as v13.4.2 (TELEPORT_MANY + stuck dialog fix).
-
-- `updateJson` → `refs/heads/main/update.json` (APatch fetch)
-- `versionCode: 21` — OTA over 13.4 / 13.4.2 (code 19–20)
-
-versionCode: 21
-version: v13.4.3
-
-Flash → reboot. APK v22.01+.
+Download: https://www.miragespoof.in/
+Release: https://github.com/Rajatbissa/mirage-spoofer/releases/tag/v21.37
